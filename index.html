@@ -206,6 +206,24 @@
         .rsvp-btn:hover {
             background-color: var(--accent-color);
         }
+        
+        /* --- EMBEDDED RSVP FORM --- */
+        .rsvp-form-container {
+            width: 100%;
+            max-width: 720px;
+            margin: 30px auto 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .rsvp-form-container iframe {
+            display: block;
+            width: 100%;
+            min-height: 1100px;
+            border: 0;
+        }
 
         /* --- FOOTER --- */
         footer {
@@ -302,16 +320,21 @@
             </iframe>
         </div>
     </section>
-
-    <div id="rsvp" class="alt-bg">
-        <section class="section-container" style="padding: 60px 20px;">
-            <h2>Kindly Reply</h2>
-            <p>Por favor confirme su asistencia en o antes de  2026.</p>
-            <p style="margin-top: 10px; font-size: 0.9rem; color: #666;">Click below to fill out our quick digital RSVP form.</p>
-            
-            <a href="https://forms.google.com" target="_blank" class="rsvp-btn">RSVP Online</a>
-        </section>
-    </div>
+ 
+    <div class="rsvp-form-container">
+        <iframe
+            src="https://docs.google.com/forms/d/e/1FAIpQLSdup4u00IkyMwq3AzU7q-cw5xKO1ynhmiTnItqlT8r_5s-5GA/viewform?"
+            embedded=true
+            width="640" 
+            height="1267" 
+            frameborder="0" 
+            marginheight="0" 
+            marginwidth="0"
+            title="Ruth and Charlie Wedding RSVP Form"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div> 
 
     <footer>
         <p>Thank you for being a part of our story.</p>
