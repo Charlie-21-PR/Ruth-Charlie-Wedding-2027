@@ -234,13 +234,181 @@
             letter-spacing: 1px;
         }
 
-        /* --- RESPONSIVE DESIGN (MOBILE optimized) --- */
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 3rem; }
-            .hero p { font-size: 1rem; }
-            h2 { font-size: 2rem; }
-            nav a { margin: 0 7px; font-size: 0.8rem; }
-        }
+/* --- RESPONSIVE DESIGN --- */
+
+/* Tablets and smaller screens */
+@media screen and (max-width: 768px) {
+
+    /* Navigation */
+    nav {
+        padding: 12px 8px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 16px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 0.75rem;
+        letter-spacing: 0.5px;
+    }
+
+    /* Hero / Cover */
+    .hero {
+        min-height: 75vh;
+        height: auto;
+        padding: 80px 15px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.5rem, 8vw, 3.5rem);
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+        letter-spacing: 2px;
+    }
+
+    /* Section spacing */
+    section {
+        padding: 55px 20px;
+    }
+
+    .alt-bg .section-container {
+        padding: 10px 20px;
+    }
+
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+
+    /* Photo gallery */
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .gallery-grid img {
+        height: 220px;
+    }
+
+    /* Itinerary */
+    .timeline {
+        margin-top: 30px;
+        padding-left: 25px;
+    }
+
+    .timeline-item::before {
+        left: -32px;
+    }
+
+    /* Location map */
+    .map-container iframe {
+        height: 350px;
+    }
+
+    /* RSVP */
+    .rsvp-form-container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .rsvp-form-container iframe {
+        width: 100%;
+        min-height: 1200px;
+    }
+}
+
+
+/* Small mobile phones */
+@media screen and (max-width: 480px) {
+
+    /* Navigation */
+    nav {
+        gap: 9px 12px;
+        padding: 12px 5px;
+    }
+
+    nav a {
+        font-size: 0.68rem;
+    }
+
+    /* Cover */
+    .hero {
+        min-height: 70vh;
+        padding: 65px 12px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+        line-height: 1.1;
+    }
+
+    .hero p {
+        font-size: 0.8rem;
+        letter-spacing: 1.5px;
+    }
+
+    /* General text */
+    section {
+        padding: 45px 16px;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    /* Gallery: one photo per row */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .gallery-grid img {
+        height: 280px;
+    }
+
+    /* Itinerary */
+    .timeline {
+        padding-left: 22px;
+    }
+
+    .timeline-item::before {
+        left: -29px;
+    }
+
+    .event-title {
+        font-size: 1.25rem;
+    }
+
+    /* Map */
+    .map-container iframe {
+        height: 300px;
+    }
+
+    /* RSVP form */
+    .rsvp-form-container {
+        margin-top: 20px;
+        border-radius: 5px;
+    }
+
+    .rsvp-form-container iframe {
+        min-height: 1250px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 30px 15px;
+        font-size: 0.8rem;
+    }
+}
     </style>
 </head>
 <body>
