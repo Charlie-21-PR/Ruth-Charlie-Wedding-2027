@@ -13,7 +13,7 @@
         /* --- DESIGN VARIABLES & RESET --- */
         :root {
             --primary-color: #842b46;   /* Elegant Taupe */ /* Berry Color */
-            --accent-color: #bfa38a;    /* Soft Gold/Champagne */
+            --accent-color: #673147;/*#bfa38a;*/    /* Soft Gold/Champagne */
             --bg-light: #faf7f2;        /* Off-white background */
             --text-dark: #2c2a29;       /* Charcoal for readability */
             --font-serif: 'Cormorant Garamond', serif;
@@ -206,6 +206,24 @@
         .rsvp-btn:hover {
             background-color: var(--accent-color);
         }
+        
+        /* --- EMBEDDED RSVP FORM --- */
+        .rsvp-form-container {
+            width: 100%;
+            max-width: 720px;
+            margin: 30px auto 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .rsvp-form-container iframe {
+            display: block;
+            width: 100%;
+            min-height: 1100px;
+            border: 0;
+        }
 
         /* --- FOOTER --- */
         footer {
@@ -238,11 +256,11 @@
     <div id="home" class="hero">
         <h1>Ruth & Charlie</h1>
         <p>Are Getting Married</p>
-        <p style="font-size: 1.5rem; margin-top: 25px; font-family: var(--font-serif);">10 . 24 . 2026</p>
+        <p style="font-size: 1.5rem; margin-top: 25px; font-family: var(--font-serif);">26 de junio de 2026</p>
     </div>
 
     <section id="photos">
-        <h2>Our Favorite Memories</h2>
+        <h2>Our LOVE STORY</h2>
         <p>A glimpse into our journey together</p>
         <div class="gallery-grid">
             <img src="images/Story 1.webp" alt="Engagement 1">
@@ -263,19 +281,19 @@
                     <p>Join us as we exchange vows in the main courtyard.</p>
                 </div>
                 <div class="timeline-item">
-                    <div class="time">5:30 PM</div>
+                    <div class="time">5:45 PM</div>
                     <div class="event-title">Cocktail Hour</div>
-                    <p>Drinks and hors d'oeuvres served on the terrace garden.</p>
+                    <p>Disfruta de un coctel y entremes de bienvenida.</p>
                 </div>
                 <div class="timeline-item">
-                    <div class="time">6:30 PM</div>
+                    <div class="time">6:45PM</div>
                     <div class="event-title">Dinner & Reception</div>
-                    <p>A formal dinner followed by toasts, cake cutting, and unmissable dancing.</p>
+                    <p>Comienza la cena matrimonial, el corte del bizcocho, la musica y el baile.</p>
                 </div>
                 <div class="timeline-item">
                     <div class="time">11:00 PM</div>
                     <div class="event-title">Grand Send-Off</div>
-                    <p>Grab a sparkler and help send the newlyweds off in style!</p>
+                    <p>Despide con nosotros la noche para el comienzo de nuestr vida matrimonial.</p>
                 </div>
             </div>
         </section>
@@ -283,7 +301,7 @@
 
     <section id="location">
         <h2>Location & Travel</h2>
-        <p><strong>The Grand Pavilion</strong><br>123 Ocean Drive, San Juan, Puerto Rico</p>
+        <p><strong>Hacienda el Lago</strong><br>Sector 40 Interior, Bo, C. Evaristo Hernández, Cayey, 00737</p>
         
         <div class="map-container">
             <!--<iframe 
@@ -302,16 +320,30 @@
             </iframe>
         </div>
     </section>
+ 
+<!-- RSVP SECTION -->
+<div id="rsvp" class="alt-bg">
 
-    <div id="rsvp" class="alt-bg">
-        <section class="section-container" style="padding: 60px 20px;">
-            <h2>Kindly Reply</h2>
-            <p>Please let us know your plans by September 1st, 2026.</p>
-            <p style="margin-top: 10px; font-size: 0.9rem; color: #666;">Click below to fill out our quick digital RSVP form.</p>
-            
-            <a href="https://forms.google.com" target="_blank" class="rsvp-btn">RSVP Online</a>
-        </section>
-    </div>
+    <section class="section-container">
+
+        <h2>Kindly Reply</h2>
+
+        <p>We are so excited to celebrate our special day with you!</p>
+
+        <p>Please confirm your attendance by completing the form below.</p>
+
+        <div class="rsvp-form-container">
+            <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLSdup4u00IkyMwq3AzU7q-cw5xKO1ynhmiTnItqlT8r_5s-5GA/viewform?embedded=true"
+                title="Ruth and Charlie Wedding RSVP Form"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </section>
+
+</div>
 
     <footer>
         <p>Thank you for being a part of our story.</p>
